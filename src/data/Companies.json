@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "TechNova Solutions",
+    "industry": "Software",
+    "location": "Hyderabad",
+    "employees": 250,
+    "website": "https://technova.com",
+    "logo": "https://logo.clearbit.com/microsoft.com"
+  },
+  {
+    "id": 2,
+    "name": "CloudSync Labs",
+    "industry": "Cloud Computing",
+    "location": "Bangalore",
+    "employees": 180,
+    "website": "https://cloudsync.com",
+    "logo": "https://logo.clearbit.com/google.com"
+  },
+  {
+    "id": 3,
+    "name": "FinEdge Technologies",
+    "industry": "FinTech",
+    "location": "Mumbai",
+    "employees": 320,
+    "website": "https://finedge.com",
+    "logo": "https://logo.clearbit.com/paypal.com"
+  },
+  {
+    "id": 4,
+    "name": "HealthAxis",
+    "industry": "Healthcare",
+    "location": "Chennai",
+    "employees": 140,
+    "website": "https://healthaxis.com",
+    "logo": "https://logo.clearbit.com/cvshealth.com"
+  },
+  {
+    "id": 5,
+    "name": "EduSpark",
+    "industry": "EdTech",
+    "location": "Pune",
+    "employees": 95,
+    "website": "https://eduspark.com",
+    "logo": "https://logo.clearbit.com/coursera.org"
+  },
+  {
+    "id": 6,
+    "name": "RetailVerse",
+    "industry": "E-commerce",
+    "location": "Delhi",
+    "employees": 410,
+    "website": "https://retailverse.com",
+    "logo": "https://logo.clearbit.com/amazon.com"
+  },
+  {
+    "id": 7,
+    "name": "DataCraft Analytics",
+    "industry": "Data Analytics",
+    "location": "Hyderabad",
+    "employees": 160,
+    "website": "https://datacraft.com",
+    "logo": "https://logo.clearbit.com/tableau.com"
+  },
+  {
+    "id": 8,
+    "name": "CyberFort Security",
+    "industry": "Cybersecurity",
+    "location": "Bangalore",
+    "employees": 210,
+    "website": "https://cyberfort.com",
+    "logo": "https://logo.clearbit.com/norton.com"
+  },
+  {
+    "id": 9,
+    "name": "GreenGrid Energy",
+    "industry": "Renewable Energy",
+    "location": "Ahmedabad",
+    "employees": 130,
+    "website": "https://greengrid.com",
+    "logo": "https://logo.clearbit.com/tesla.com"
+  },
+  {
+    "id": 10,
+    "name": "NextGen Robotics",
+    "industry": "Robotics",
+    "location": "Hyderabad",
+    "employees": 75,
+    "website": "https://nextgenrobotics.com",
+    "logo": "https://logo.clearbit.com/bostondynamics.com"
+  },
+  {
+    "id": 11,
+    "name": "BrightPath Logistics",
+    "industry": "Logistics",
+    "location": "Kolkata",
+    "employees": 290,
+    "website": "https://brightpathlogistics.com",
+    "logo": "https://logo.clearbit.com/fedex.com"
+  },
+  {
+    "id": 12,
+    "name": "PixelForge Studios",
+    "industry": "Gaming",
+    "location": "Bangalore",
+    "employees": 115,
+    "website": "https://pixelforge.com",
+    "logo": "https://logo.clearbit.com/unity.com"
+  },
+  {
+    "id": 13,
+    "name": "MediCore Pharma",
+    "industry": "Pharmaceuticals",
+    "location": "Hyderabad",
+    "employees": 360,
+    "website": "https://medicore.com",
+    "logo": "https://logo.clearbit.com/pfizer.com"
+  },
+  {
+    "id": 14,
+    "name": "SmartBuild Infra",
+    "industry": "Construction",
+    "location": "Delhi",
+    "employees": 500,
+    "website": "https://smartbuild.com",
+    "logo": "https://logo.clearbit.com/caterpillar.com"
+  },
+  {
+    "id": 15,
+    "name": "TravelNest",
+    "industry": "Travel",
+    "location": "Goa",
+    "employees": 85,
+    "website": "https://travelnest.com",
+    "logo": "https://logo.clearbit.com/airbnb.com"
+  },
+  {
+    "id": 16,
+    "name": "AI Vision Labs",
+    "industry": "Artificial Intelligence",
+    "location": "Hyderabad",
+    "employees": 145,
+    "website": "https://aivisionlabs.com",
+    "logo": "https://logo.clearbit.com/openai.com"
+  },
+  {
+    "id": 17,
+    "name": "AgroWave",
+    "industry": "Agriculture",
+    "location": "Lucknow",
+    "employees": 70,
+    "website": "https://agrowave.com",
+    "logo": "https://logo.clearbit.com/johndeere.com"
+  },
+  {
+    "id": 18,
+    "name": "UrbanHive Realty",
+    "industry": "Real Estate",
+    "location": "Mumbai",
+    "employees": 230,
+    "website": "https://urbanhive.com",
+    "logo": "https://logo.clearbit.com/zillow.com"
+  },
+  {
+    "id": 19,
+    "name": "Quantum Telecom",
+    "industry": "Telecommunications",
+    "location": "Chennai",
+    "employees": 390,
+    "website": "https://quantumtelecom.com",
+    "logo": "https://logo.clearbit.com/verizon.com"
+  },
+  {
+    "id": 20,
+    "name": "FoodFusion Pvt Ltd",
+    "industry": "Food & Beverage",
+    "location": "Bangalore",
+    "employees": 125,
+    "website": "https://foodfusion.com",
+    "logo": "https://logo.clearbit.com/starbucks.com"
+  },
+  {
+    "id": 21,
+    "name": "FoodFusion Pvt Ltd",
+    "industry": "Food & Beverage",
+    "location": "Bangalore",
+    "employees": 125,
+    "website": "https://foodfusion.com",
+    "logo": "https://logo.clearbit.com/starbucks.com"
+  }
+]
